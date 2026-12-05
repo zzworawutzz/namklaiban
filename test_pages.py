@@ -138,7 +138,7 @@ def test_runtime_libraries_are_pinned_exactly_and_pyproject_matches_requirements
 
 
 def test_pins_installed_here_are_the_pins_in_the_file():
-    """The .venv / the tests job really run the Python-3.9 set the file says (so a stale pin cannot hide behind a newer install)."""
+    """The .venv / the tests job really run the versions the file says (so a stale pin cannot hide behind a newer install)."""
     from importlib import metadata
     from packaging.requirements import Requirement
     for l in _runtime_pins():
